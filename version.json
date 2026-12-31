@@ -1,8 +1,8 @@
 {
-  "version": "0.14.0",
+  "version": "0.14.1",
   "moteur": "4.8",
-  "paquet": "Colonie-0.14.0.pck",
-  "taille": 4044136,
-  "sha256": "d72c2cec04b49ead4904a99602d9b913b5e679f795987ab821b7574407165c81",
-  "nouveautes": "Chasseurs, tisserand et manteaux contre le froid, puits pour une eau propre et moins de maladies."
+  "paquet": "Colonie-0.14.1.pck",
+  "taille": 4045128,
+  "sha256": "e1232eff9c7dea80b80d1ef21481148e8e323aa4e391ff6421495600468b20b9",
+  "nouveautes": "Les puits proches se partagent les habitants, sans les compter deux fois."
 }
