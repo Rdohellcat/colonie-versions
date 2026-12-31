@@ -1,8 +1,8 @@
 {
-  "version": "0.10.2",
+  "version": "0.12.0",
   "moteur": "4.8",
-  "paquet": "Colonie-0.10.2.pck",
-  "taille": 3680908,
-  "sha256": "c3602c7656eeebb3355d6d4c61620028caa899c8b58d6980dd93609df1f75481",
-  "nouveautes": "Ferme l'ancienne fenêtre : à partir de la prochaine mise à jour, elle se fermera toute seule."
+  "paquet": "Colonie-0.12.0.pck",
+  "taille": 3704440,
+  "sha256": "1cc9282a7b8fa00d803b0cad030fbb649bf9f0dc9534af00cf463502d2fd8e39",
+  "nouveautes": "Statistiques avec graphiques, contenu des entrepôts, remplacement automatique des morts, meilleure répartition des postes, pause en changeant de fenêtre. Depuis la 0.11 : niveaux moyen et dur plus difficiles, maladies des champs, accidents."
 }
