@@ -1,8 +1,8 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "moteur": "4.8",
-  "paquet": "Colonie-0.12.0.pck",
+  "paquet": "Colonie-0.13.0.pck",
   "taille": 3704440,
-  "sha256": "1cc9282a7b8fa00d803b0cad030fbb649bf9f0dc9534af00cf463502d2fd8e39",
-  "nouveautes": "Statistiques avec graphiques, contenu des entrepôts, remplacement automatique des morts, meilleure répartition des postes, pause en changeant de fenêtre. Depuis la 0.11 : niveaux moyen et dur plus difficiles, maladies des champs, accidents."
+  "sha256": "aa92c43b6956fbdadbc8ddf62bc2d5847abb132f3de5d7be4aec1bfdd921253b",
+  "nouveautes": "La forge produit moins d'outils ; maisons, murailles, tours, donjon, chemins et grands bâtiments demandent plus de pierre."
 }
