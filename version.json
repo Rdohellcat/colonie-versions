@@ -1,8 +1,8 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "moteur": "4.8",
-  "paquet": "Colonie-0.11.0.pck",
-  "taille": 3682364,
-  "sha256": "632a6f39ec65396b0c5eae1007f193b5090c22c4c814699388571b4a8324cd29",
-  "nouveautes": "Niveaux moyen et dur plus difficiles, champs moins productifs, maladies des champs, accidents mortels à la mine et à la carrière."
+  "paquet": "Colonie-0.12.0.pck",
+  "taille": 3704440,
+  "sha256": "1cc9282a7b8fa00d803b0cad030fbb649bf9f0dc9534af00cf463502d2fd8e39",
+  "nouveautes": "Statistiques avec graphiques, contenu des entrepôts, remplacement automatique des morts, meilleure répartition des postes, pause en changeant de fenêtre. Depuis la 0.11 : niveaux moyen et dur plus difficiles, maladies des champs, accidents."
 }
