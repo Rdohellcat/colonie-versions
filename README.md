@@ -101,6 +101,7 @@ Clique sur un bâtiment ou un habitant pour ouvrir sa fiche, à droite.
 | Zoomer | Molette | Écarter ou rapprocher deux doigts |
 | Voir une fiche | Clic | Toucher |
 | Utiliser un outil | Clic ou glisser | Un doigt ; deux doigts bougent la vue |
+| Poser un bâtiment | Clic | Glisser l'aperçu, puis *Poser* ; glisser à côté bouge la vue |
 | Tourner un bâtiment | R | Bouton Tourner |
 | Quitter l'outil | Clic droit ou Échap | Bouton Terminer |
 | Garder le même bâtiment en main | Maj en cliquant (automatique pour les maisons et les champs) | |
@@ -113,7 +114,7 @@ Clique sur un bâtiment ou un habitant pour ouvrir sa fiche, à droite.
 
 Sur téléphone, le panneau des métiers s'ouvre avec le bouton *Métiers*, et démolir un bâtiment demande de le toucher deux fois.
 
-![Le jeu sur téléphone, avec ses boutons Tourner, Poser et Terminer](images/guide/android.jpg)
+![Le jeu sur téléphone, avec ses boutons Fermer, Tourner et Poser](images/guide/android.jpg)
 
 ## Les ressources
 
