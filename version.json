@@ -1,8 +1,8 @@
 {
-  "version": "0.17.4",
+  "version": "0.17.5",
   "moteur": "4.8",
-  "paquet": "Colonie-0.17.4.pck",
-  "taille": 4651436,
-  "sha256": "925fc7019bfe79fdcc41efd0e2d07b9b233b45acd62a95f051f7ed6f27f41f33",
-  "nouveautes": "Entre deux tours, le pont-levis devient une arche de pierre qui les touche. Pendant une attaque, tous les gardes rejoignent leur tour et y restent. Maîtriser l'eau : canaux à creuser (menu Terrain, 2 bois et 3 pierre par case), champs irrigués près d'un canal (25 % de récolte en plus, sécheresse sans effet), moulin à eau (30 % de nourriture en plus sur les récoltes), pont-levis (menu Fortifications). Un canal autour du village arrête les pillards ; levé, le pont-levis bloque aussi les habitants. Le fer arrive environ deux fois moins vite, à la mine comme à la main."
+  "paquet": "Colonie-0.17.5.pck",
+  "taille": 4833076,
+  "sha256": "bb0582563b7c6c68a14290cd4797bae3051b752ada558656003a935146d11488",
+  "nouveautes": "Contre une tour, une muraille ou une palissade, le pont-levis devient une arche de pierre qui les touche. Pendant une attaque, tous les gardes rejoignent leur tour et y restent. Maîtriser l'eau : canaux à creuser (menu Terrain, 2 bois et 3 pierre par case), champs irrigués près d'un canal (25 % de récolte en plus, sécheresse sans effet), moulin à eau (30 % de nourriture en plus sur les récoltes), pont-levis (menu Fortifications). Un canal autour du village arrête les pillards ; levé, le pont-levis bloque aussi les habitants. Le fer arrive environ deux fois moins vite, à la mine comme à la main."
 }

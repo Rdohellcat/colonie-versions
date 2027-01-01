@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.17.4, sur Windows et Android.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.17.5, sur Windows et Android.
 
 ## Sommaire
 
@@ -231,7 +231,7 @@ Pour un pont, clique sur la rivière : le jeu choisit la traversée la plus cour
 2. Trace le canal autour du village, en passant par le pont-levis. La rivière peut compléter le tour.
 3. N'y laisse pas de pont en bois : les pillards l'empruntent.
 
-Le pont-levis se lève seul quand des pillards approchent, et se baisse après l'attaque. Sa fiche permet aussi de le garder levé ou baissé. **Levé, il bloque aussi tes habitants** : ceux qui sont dehors y restent, et ceux qui sont dedans ne sortent plus. Garde donc de la nourriture et un entrepôt à l'intérieur. Devant l'eau, les pillards attendent un moment, puis repartent. Un entrepôt resté dehors peut toujours être pillé. Encadré par deux tours au bord de l'eau, il devient une arche de pierre qui les relie.
+Le pont-levis se lève seul quand des pillards approchent, et se baisse après l'attaque. Sa fiche permet aussi de le garder levé ou baissé. **Levé, il bloque aussi tes habitants** : ceux qui sont dehors y restent, et ceux qui sont dedans ne sortent plus. Garde donc de la nourriture et un entrepôt à l'intérieur. Devant l'eau, les pillards attendent un moment, puis repartent. Un entrepôt resté dehors peut toujours être pillé. Si une tour, une muraille ou une palissade le touche, il devient une arche de pierre qui s'y raccorde.
 
 ![Un village entouré de douves](images/guide/douves.jpg)
 
