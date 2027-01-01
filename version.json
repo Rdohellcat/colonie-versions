@@ -1,8 +1,8 @@
 {
-  "version": "0.15.0",
+  "version": "0.15.1",
   "moteur": "4.8",
-  "paquet": "Colonie-0.15.0.pck",
-  "taille": 4140260,
-  "sha256": "6c4b39db8e6ee875307098e50c28f2a19fd295696a078be760ab2412a2a254d0",
-  "nouveautes": "Affichage bien plus léger, surtout en dézoomant, et un diagnostic des lenteurs dans le menu (F3)."
+  "paquet": "Colonie-0.15.1.pck",
+  "taille": 4142900,
+  "sha256": "10f55a82dec6e3da4a487d67bb7b54cb4d879de059e7193332819e1db198f864",
+  "nouveautes": "Diagnostic (F3) : on peut jouer avec l'affichage ouvert, et un fichier de relevés à envoyer. Affichage du jeu bien plus léger."
 }
