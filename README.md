@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.17.5, sur Windows et Android.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.18.0, sur Windows et Android.
 
 ## Sommaire
 
@@ -87,7 +87,7 @@ La partie commence au printemps. Une année dure 15 minutes à la vitesse ×1, e
 3. **La population et le bien-être** moyen.
 4. **La vitesse du jeu**, les statistiques et le menu.
 5. **Les métiers** : personnes en poste et postes ouverts. **−** et **+** en retirent ou en ajoutent. Un métier apparaît quand son bâtiment est construit.
-6. **Les constructions**, rangées en sous-menus : maison et stock, nourriture, bois, pierre et fer, ateliers, services, terrain (chemins, pont et canal) et fortifications.
+6. **Les constructions**, rangées en sous-menus : maison et stock, nourriture, bois, pierre et fer, ateliers, services, terrain (chemins, pont, canal et barrage) et fortifications.
 7. **Les ordres** : couper, ramasser, effacer. Ils restent affichés dans tous les sous-menus.
 
 Les alertes s'affichent sous les métiers, les plus graves en premier : nourriture qui manque, habitants sans maison, bâtiment sans personne.
@@ -221,9 +221,19 @@ Pour un pont, clique sur la rivière : le jeu choisit la traversée la plus cour
 
 ![Un canal tiré de la rivière jusqu'à un champ, et un moulin sur la berge](images/guide/canal.jpg)
 
-**Irriguer.** Un champ à deux cases au plus d'un canal donne 25 % de plus, et la sécheresse ne lui prend rien. Être au bord de la rivière ne suffit pas : il faut un canal.
+**Irriguer.** Un champ à deux cases au plus d'un canal donne 25 % de plus, et la sécheresse lui prend deux fois moins de semis. Être au bord de la rivière ne suffit pas : il faut un canal.
 
 **Moudre le grain.** Le moulin à eau transforme la récolte des champs en farine, soit 30 % de nourriture en plus. Sa roue doit toucher la rivière ou un canal : pendant la pose, son côté est en bleu, et **R** le fait tourner. La cueillette, la pêche et la chasse ne passent pas au moulin.
+
+<img src="images/guide/icones/ico_barrage.png" width="40" align="left" alt=""> **Construire un barrage.** Dans le sous-menu *Terrain*, montre la rivière : le barrage va tout seul d'une rive à l'autre, et **R** change son sens. Il coûte 60 bois, 80 pierre et 30 fer, plus 10 bois et 30 pierre par case de rivière, sur 12 cases au plus. Il se pose dès le début du jeu et ne compte pas pour débloquer les fortifications.
+
+![Un barrage, sa retenue et un moulin à son pied](images/guide/barrage.jpg)
+
+- **Réserve.** Les canaux qui partent de la retenue irriguent à quatre cases au lieu de deux, et la sécheresse ne prend rien à leurs champs.
+- **Moulin.** Si sa roue touche l'eau juste sous le barrage, à deux cases au plus, il donne 50 % de nourriture en plus au lieu de 30 %.
+- **Passage.** On traverse la rivière sur sa crête. Les pillards aussi.
+
+En échange, l'eau noie les terres basses en amont, sur 12 cases de rivière environ. Pendant la pose, elles sont en bleu : arbres, rochers et chemins y seront perdus. Le jeu refuse de noyer un bâtiment, un mur ou l'accès d'un pont, et le montre en rouge. Si tu démolis le barrage, les terres réapparaissent, nues. Rebouche d'abord les canaux qui partent de la retenue.
 
 **Entourer le village de douves.** Les pillards ne traversent pas l'eau.
 
@@ -260,7 +270,7 @@ Quand quelqu'un meurt, un manœuvre reprend son poste. Garde toujours quelques m
 | | Métier | Travail |
 |---|---|---|
 | <img src="images/guide/icones/hab_manoeuvre.png" width="30" alt=""> | **Manœuvre** | Livre les chantiers, coupe les arbres marqués, ramasse les pierres. Toute personne sans métier est manœuvre. |
-| <img src="images/guide/icones/hab_batisseur.png" width="30" alt=""> | **Bâtisseur** | Construit bâtiments, chemins, ponts, canaux et murs, et répare les murs. |
+| <img src="images/guide/icones/hab_batisseur.png" width="30" alt=""> | **Bâtisseur** | Construit bâtiments, chemins, ponts, canaux, barrages et murs, et répare les murs. |
 | <img src="images/guide/icones/hab_cueilleur.png" width="30" alt=""> | **Cueilleur** | Rapporte à manger de la forêt. |
 | <img src="images/guide/icones/hab_fermier.png" width="30" alt=""> | **Fermier** | Sème et moissonne, puis aide les manœuvres le reste de l'année. |
 | <img src="images/guide/icones/hab_meunier.png" width="30" alt=""> | **Meunier** | Moud le grain des champs en farine. |
@@ -300,7 +310,7 @@ Bois de chauffage à prévoir pour un hiver, par maison habitée :
 ### Avec l'option Saisons rudes
 
 - **Tempête** : on se déplace bien plus lentement, et des arbres sont abattus.
-- **Sécheresse**, en été : un tiers des semis est perdu, sauf près d'un canal, et la cueillette et les puits donnent moins.
+- **Sécheresse**, en été : un tiers des semis est perdu (deux fois moins près d'un canal, rien si un barrage l'alimente), et la cueillette et les puits donnent moins.
 - **Gel précoce**, en automne : la moitié de ce qui n'est pas encore moissonné est perdue.
 - **Grand froid**, en hiver : les maisons brûlent plus de bois.
 
