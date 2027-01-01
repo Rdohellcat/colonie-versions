@@ -1,8 +1,8 @@
 {
-  "version": "0.15.4",
+  "version": "0.15.5",
   "moteur": "4.8",
-  "paquet": "Colonie-0.15.4.pck",
-  "taille": 4162820,
-  "sha256": "01d7f321c22b9ac855720d93d4faab3ed30af74b63b0a782576261b714a063fe",
-  "nouveautes": "Les fermiers récoltent deux cases par trajet et finissent leurs champs avant l'hiver. Sélection des bâtiments corrigée près des tours (0.15.3)."
+  "paquet": "Colonie-0.15.5.pck",
+  "taille": 4162772,
+  "sha256": "344d37796869c659d09896956e3f5441c144f152b0029a65c8bc331abef1ca00",
+  "nouveautes": "Une porte placée entre deux tours se raccorde aux deux. Les fermiers récoltent deux cases par trajet et finissent leurs champs avant l'hiver (0.15.4). Sélection des bâtiments corrigée près des tours (0.15.3)."
 }
