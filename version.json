@@ -1,8 +1,8 @@
 {
-  "version": "0.15.2",
+  "version": "0.15.5",
   "moteur": "4.8",
-  "paquet": "Colonie-0.15.2.pck",
-  "taille": 4162356,
-  "sha256": "c9f2d3d120284a2151b13fa0c3b44cf47ed5a71a488f1748985dbc8229c7215a",
-  "nouveautes": "Beaucoup plus fluide quand de nombreux arbres sont marqués à couper. Mesures du diagnostic corrigées."
+  "paquet": "Colonie-0.15.5.pck",
+  "taille": 4162772,
+  "sha256": "344d37796869c659d09896956e3f5441c144f152b0029a65c8bc331abef1ca00",
+  "nouveautes": "Une porte placée entre deux tours se raccorde aux deux. Les fermiers récoltent deux cases par trajet et finissent leurs champs avant l'hiver (0.15.4). Sélection des bâtiments corrigée près des tours (0.15.3)."
 }
