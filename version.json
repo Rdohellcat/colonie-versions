@@ -1,8 +1,8 @@
 {
-  "version": "0.16.1",
+  "version": "0.17.0",
   "moteur": "4.8",
-  "paquet": "Colonie-0.16.1.pck",
-  "taille": 4169972,
-  "sha256": "2ce5b3aba91cf1882e1781b97ddc08f30214a0e06a3160541ced3f08abdc7e98",
-  "nouveautes": "Les murs et les portes se collent mieux aux tours et aux donjons."
+  "paquet": "Colonie-0.17.0.pck",
+  "taille": 4473428,
+  "sha256": "e5775b3107982856a87ffb6943290363d87e64d05c5656e0e6cdf12754d0bcad",
+  "nouveautes": "Maîtriser l'eau : canaux à creuser (menu Terrain), champs irrigués près d'un canal (25 % de récolte en plus, sécheresse sans effet), moulin à eau (30 % de nourriture en plus sur les récoltes), pont-levis (menu Fortifications). Un canal autour du village arrête les pillards ; levé, le pont-levis bloque aussi les habitants."
 }
