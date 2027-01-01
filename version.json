@@ -1,8 +1,8 @@
 {
-  "version": "0.17.1",
+  "version": "0.17.2",
   "moteur": "4.8",
-  "paquet": "Colonie-0.17.1.pck",
-  "taille": 4473428,
-  "sha256": "23843ffdeab8601038134c0e414937fb88ec53b72484eccbea2d2deee53b1b86",
-  "nouveautes": "Le fer arrive environ deux fois moins vite, à la mine comme à la main."
+  "paquet": "Colonie-0.17.2.pck",
+  "taille": 4474036,
+  "sha256": "b5acf5019ce7db895c48ebaafeb7e6965e4af9ee71ad545922dc23c3a352eb01",
+  "nouveautes": "Creuser un canal coûte maintenant 2 bois et 3 pierre par case. Les canaux déjà creusés ne changent pas."
 }

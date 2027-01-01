@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.17.1, sur Windows et Android.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.17.2, sur Windows et Android.
 
 ## Sommaire
 
@@ -217,7 +217,7 @@ Pour un pont, clique sur la rivière : le jeu choisit la traversée la plus cour
 
 ## Maîtriser l'eau
 
-<img src="images/guide/icones/ico_canal.png" width="40" align="left" alt=""> **Creuser un canal.** Dans le sous-menu *Terrain*, glisse depuis la rivière ou depuis un autre canal. Les bâtisseurs creusent en partant de l'eau. Cela ne coûte que du travail. Si le tracé croise un chemin, ils y posent un pont en bois (5 bois). Pour reboucher un canal, utilise *Effacer*, en commençant par le bout.
+<img src="images/guide/icones/ico_canal.png" width="40" align="left" alt=""> **Creuser un canal.** Dans le sous-menu *Terrain*, glisse depuis la rivière ou depuis un autre canal. Les bâtisseurs creusent en partant de l'eau. Chaque case coûte 2 bois et 3 pierre. Si le tracé croise un chemin, ils y posent un pont en bois (5 bois de plus). Pour reboucher un canal, utilise *Effacer*, en commençant par le bout.
 
 ![Un canal tiré de la rivière jusqu'à un champ, et un moulin sur la berge](images/guide/canal.jpg)
 
