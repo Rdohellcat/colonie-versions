@@ -1,8 +1,8 @@
 {
-  "version": "0.15.3",
+  "version": "0.15.4",
   "moteur": "4.8",
-  "paquet": "Colonie-0.15.3.pck",
-  "taille": 4162708,
-  "sha256": "aa859fb661af381507d3b7b79ace80dcddde40401004ee334c1af07fe0d4af62",
-  "nouveautes": "La souris désigne de nouveau le bon bâtiment, même près d'une tour."
+  "paquet": "Colonie-0.15.4.pck",
+  "taille": 4162820,
+  "sha256": "01d7f321c22b9ac855720d93d4faab3ed30af74b63b0a782576261b714a063fe",
+  "nouveautes": "Les fermiers récoltent deux cases par trajet et finissent leurs champs avant l'hiver. Sélection des bâtiments corrigée près des tours (0.15.3)."
 }
