@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.16.0. Android est encore en 0.14.2 : sans le diagnostic, les sous-menus, les statistiques au-delà de 2 ans ni la production par bâtiment.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.16.0, la même sur Windows et Android.
 
 ## Sommaire
 
