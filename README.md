@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.14.1.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.15.0 (0.14.2 sur Android, sans le diagnostic).
 
 ## Sommaire
 
@@ -109,6 +109,7 @@ Clique sur un bâtiment ou un habitant pour ouvrir sa fiche, à droite.
 | Vitesse ×1, ×2, ×5 | 1, 2, 3 | Boutons en haut |
 | Statistiques | T | Bouton Stats |
 | Sauvegarder | F5 | Menu |
+| Diagnostic des lenteurs | F3 ou Menu | |
 | Couper le son | M | Volume dans le menu |
 | Menu | Échap | Bouton Menu |
 
@@ -351,5 +352,7 @@ Au lancement, la version Windows regarde ici si une version plus récente existe
 - **N'agrandis pas trop vite** : des maisons vides amènent vite des enfants, qui mangent avant de travailler.
 - **Garde des manœuvres libres** : sans eux, aucun matériau n'arrive aux chantiers.
 - **Mets en pause** (Espace) pour réfléchir : tu peux donner tous tes ordres pendant la pause.
+
+Le jeu rame ? Ouvre **Diagnostic FPS** dans le menu (F3), laisse tourner une minute ou deux, puis *Copier le rapport* et colle-le dans l'issue. Il décrit la partie, l'ordinateur et ce qui prend du temps, sans ton nom ni tes fichiers. Rien n'est envoyé tout seul.
 
 Une idée ou un problème ? Ouvre une [issue](https://github.com/Rdohellcat/colonie-versions/issues).
