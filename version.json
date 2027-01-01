@@ -1,8 +1,8 @@
 {
-  "version": "0.15.2",
+  "version": "0.15.3",
   "moteur": "4.8",
-  "paquet": "Colonie-0.15.2.pck",
-  "taille": 4162356,
-  "sha256": "c9f2d3d120284a2151b13fa0c3b44cf47ed5a71a488f1748985dbc8229c7215a",
-  "nouveautes": "Beaucoup plus fluide quand de nombreux arbres sont marqués à couper. Mesures du diagnostic corrigées."
+  "paquet": "Colonie-0.15.3.pck",
+  "taille": 4162708,
+  "sha256": "aa859fb661af381507d3b7b79ace80dcddde40401004ee334c1af07fe0d4af62",
+  "nouveautes": "La souris désigne de nouveau le bon bâtiment, même près d'une tour."
 }
