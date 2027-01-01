@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.17.2, sur Windows et Android.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.17.3, sur Windows et Android.
 
 ## Sommaire
 
@@ -275,7 +275,7 @@ Quand quelqu'un meurt, un manœuvre reprend son poste. Garde toujours quelques m
 | <img src="images/guide/icones/hab_instituteur.png" width="30" alt=""> | **Instituteur** | Fait la classe. |
 | <img src="images/guide/icones/hab_pretre.png" width="30" alt=""> | **Prêtre** | Tient l'église. Sans lui, personne n'y va. |
 | <img src="images/guide/icones/hab_medecin.png" width="30" alt=""> | **Médecin** | Soigne les malades. |
-| <img src="images/guide/icones/hab_garde.png" width="30" alt=""> | **Garde** | Tire sur les pillards depuis une tour ou le donjon. |
+| <img src="images/guide/icones/hab_garde.png" width="30" alt=""> | **Garde** | Tire sur les pillards depuis une tour ou le donjon. Pendant une attaque, il y reste. |
 
 Change les métiers avec **−** et **+**, ou choisis une personne précise depuis sa fiche.
 
@@ -338,7 +338,7 @@ Avec un donjon et une enceinte fermée, ta colonie devient un village fortifié.
 
 ![L'onglet Fortifications](images/guide/fortifications.jpg)
 
-**Les pillards**, si l'option est active, viennent une première fois environ 8 mois après le déblocage, puis tous les 9 à 15 mois. La bande grossit avec ton village et à chaque attaque. Ils ne blessent personne : ils volent dans les réserves ce que tu as en plus grande quantité, puis s'enfuient. Avec des gardes en poste, tu es prévenu plus tôt. Une bande qui perd trop de monde renonce, et les bâtisseurs relèvent les murs tombés.
+**Les pillards**, si l'option est active, viennent une première fois environ 8 mois après le déblocage, puis tous les 9 à 15 mois. La bande grossit avec ton village et à chaque attaque. Ils ne blessent personne : ils volent dans les réserves ce que tu as en plus grande quantité, puis s'enfuient. Avec des gardes en poste, tu es prévenu plus tôt. Juste avant l'attaque, tous les gardes rejoignent leur tour et y restent : ils y mangent et s'y réchauffent sur les réserves du village. Une bande qui perd trop de monde renonce, et les bâtisseurs relèvent les murs tombés.
 
 ![Des pillards devant une porte défendue par une tour](images/guide/attaque.jpg)
 
