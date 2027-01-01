@@ -1,8 +1,8 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "moteur": "4.8",
-  "paquet": "Colonie-0.16.0.pck",
-  "taille": 4169716,
-  "sha256": "b3c02a88b4b87794b74bf6fecec7d7696b3f189086896d4cb779a0ce416ee288",
-  "nouveautes": "Constructions rangées en sous-menus. Statistiques sur 5 et 10 ans. Production annuelle de chaque bâtiment et sa part dans celle du village."
+  "paquet": "Colonie-0.16.1.pck",
+  "taille": 4169972,
+  "sha256": "2ce5b3aba91cf1882e1781b97ddc08f30214a0e06a3160541ced3f08abdc7e98",
+  "nouveautes": "Les murs et les portes se collent mieux aux tours et aux donjons."
 }
