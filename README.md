@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.16.1, la même sur Windows et Android.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.18.0, sur Windows et Android.
 
 ## Sommaire
 
@@ -18,6 +18,7 @@ Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.16.1, l
 - [Les ressources](#les-ressources)
 - [Les bâtiments](#les-bâtiments)
 - [Chemins et ponts](#chemins-et-ponts)
+- [Maîtriser l'eau](#maîtriser-leau)
 - [Les habitants](#les-habitants)
 - [Les métiers](#les-métiers)
 - [Les saisons](#les-saisons)
@@ -86,7 +87,7 @@ La partie commence au printemps. Une année dure 15 minutes à la vitesse ×1, e
 3. **La population et le bien-être** moyen.
 4. **La vitesse du jeu**, les statistiques et le menu.
 5. **Les métiers** : personnes en poste et postes ouverts. **−** et **+** en retirent ou en ajoutent. Un métier apparaît quand son bâtiment est construit.
-6. **Les constructions**, rangées en sous-menus : maison et stock, nourriture, bois, pierre et fer, ateliers, services, terrain (chemins et pont) et fortifications.
+6. **Les constructions**, rangées en sous-menus : maison et stock, nourriture, bois, pierre et fer, ateliers, services, terrain (chemins, pont, canal et barrage) et fortifications.
 7. **Les ordres** : couper, ramasser, effacer. Ils restent affichés dans tous les sous-menus.
 
 Les alertes s'affichent sous les métiers, les plus graves en premier : nourriture qui manque, habitants sans maison, bâtiment sans personne.
@@ -121,7 +122,7 @@ Sur téléphone, le panneau des métiers s'ouvre avec le bouton *Métiers*, et d
 
 | | Ressource | D'où elle vient | À quoi elle sert |
 |---|---|---|---|
-| <img src="images/guide/icones/ico_nourriture.png" width="28" alt=""> | **Nourriture** | Cueillette, pêche, champs, chasse | Un adulte mange environ 90 par an, un enfant 54 |
+| <img src="images/guide/icones/ico_nourriture.png" width="28" alt=""> | **Nourriture** | Cueillette, pêche, champs, moulin, chasse | Un adulte mange environ 90 par an, un enfant 54 |
 | <img src="images/guide/icones/ico_chauffage.png" width="28" alt=""> | **Bois de chauffage** | Abri du bûcheron | Chauffer les maisons quand il gèle |
 | <img src="images/guide/icones/ico_bois.png" width="28" alt=""> | **Bois** | Arbres marqués, maison forestière | Construire, fendre, forger |
 | <img src="images/guide/icones/ico_pierre.png" width="28" alt=""> | **Pierre** | Rochers gris, carrière | Construire, paver |
@@ -165,9 +166,10 @@ Une maison habitée fume. S'il gèle et qu'elle ne fume plus, elle n'a plus de b
 | <img src="images/guide/icones/cueillette.png" width="64" alt=""> | **Cabane de cueillette** | 12 bois, 2 pierre | 4 cueilleurs | Cueille en forêt du printemps à l'automne, rien en hiver. Rendement complet avec 70 arbres autour. |
 | <img src="images/guide/icones/peche.png" width="64" alt=""> | **Cabane de pêche** | 14 bois, 4 pierre | 3 pêcheurs | À poser au bord de l'eau. Produit toute l'année, un peu moins en hiver. |
 | <img src="images/guide/icones/champ_4.png" width="64" alt=""> | **Champ** | du travail seulement | 2 fermiers | Semé au printemps, récolté à l'automne. Deux fermiers suffisent à un champ. |
+| <img src="images/guide/icones/moulin.png" width="64" alt=""> | **Moulin à eau** | 45 bois, 40 pierre, 10 fer | 1 meunier | Moud la récolte des champs : 30 % de nourriture en plus. Sa roue doit toucher l'eau. |
 | <img src="images/guide/icones/chasse.png" width="64" alt=""> | **Cabane de chasse** | 14 bois, 4 pierre | 2 chasseurs | De la viande et des fourrures toute l'année. Rendement complet avec 90 arbres autour. |
 
-Un champ entièrement semé et moissonné donne 640 de nourriture par an en Facile, 480 en Moyen et 400 en Dur. Ce qui reste sur pied en hiver est perdu.
+Un champ entièrement semé et moissonné donne 640 de nourriture par an en Facile, 480 en Moyen et 400 en Dur. Ce qui reste sur pied en hiver est perdu. Un [canal](#maîtriser-leau) tout près donne 25 % de plus.
 
 Pour choisir où mettre du monde, voici ce qu'une personne a rapporté par an, en moyenne, dans une vraie partie en Moyen : cueilleur 940, pêcheur 560, chasseur 300 (plus les fourrures), fermier 300. Ces chiffres changent avec les trajets et la forêt.
 
@@ -213,6 +215,36 @@ Pour un pont, clique sur la rivière : le jeu choisit la traversée la plus cour
 
 ![Un pont en bois au-dessus de la rivière](images/guide/pont.jpg)
 
+## Maîtriser l'eau
+
+<img src="images/guide/icones/ico_canal.png" width="40" align="left" alt=""> **Creuser un canal.** Dans le sous-menu *Terrain*, glisse depuis la rivière ou depuis un autre canal. Les bâtisseurs creusent en partant de l'eau. Chaque case coûte 2 bois et 3 pierre. Si le tracé croise un chemin, ils y posent un pont en bois (5 bois de plus). Pour reboucher un canal, utilise *Effacer*, en commençant par le bout.
+
+![Un canal tiré de la rivière jusqu'à un champ, et un moulin sur la berge](images/guide/canal.jpg)
+
+**Irriguer.** Un champ à deux cases au plus d'un canal donne 25 % de plus, et la sécheresse lui prend deux fois moins de semis. Être au bord de la rivière ne suffit pas : il faut un canal.
+
+**Moudre le grain.** Le moulin à eau transforme la récolte des champs en farine, soit 30 % de nourriture en plus. Sa roue doit toucher la rivière ou un canal : pendant la pose, son côté est en bleu, et **R** le fait tourner. La cueillette, la pêche et la chasse ne passent pas au moulin.
+
+<img src="images/guide/icones/ico_barrage.png" width="40" align="left" alt=""> **Construire un barrage.** Dans le sous-menu *Terrain*, montre la rivière : le barrage va tout seul d'une rive à l'autre, et **R** change son sens. Il coûte 60 bois, 80 pierre et 30 fer, plus 10 bois et 30 pierre par case de rivière, sur 12 cases au plus. Il se pose dès le début du jeu et ne compte pas pour débloquer les fortifications.
+
+![Un barrage, sa retenue et un moulin à son pied](images/guide/barrage.jpg)
+
+- **Réserve.** Les canaux qui partent de la retenue irriguent à quatre cases au lieu de deux, et la sécheresse ne prend rien à leurs champs.
+- **Moulin.** Si sa roue touche l'eau juste sous le barrage, à deux cases au plus, il donne 50 % de nourriture en plus au lieu de 30 %.
+- **Passage.** On traverse la rivière sur sa crête. Les pillards aussi.
+
+En échange, l'eau noie les terres basses en amont, sur 12 cases de rivière environ. Pendant la pose, elles sont en bleu : arbres, rochers et chemins y seront perdus. Le jeu refuse de noyer un bâtiment, un mur ou l'accès d'un pont, et le montre en rouge. Si tu démolis le barrage, les terres réapparaissent, nues. Rebouche d'abord les canaux qui partent de la retenue.
+
+**Entourer le village de douves.** Les pillards ne traversent pas l'eau.
+
+1. Pose d'abord un pont-levis (sous-menu *Fortifications*) là où tu veux passer.
+2. Trace le canal autour du village, en passant par le pont-levis. La rivière peut compléter le tour.
+3. N'y laisse pas de pont en bois : les pillards l'empruntent.
+
+Le pont-levis se lève seul quand des pillards approchent, et se baisse après l'attaque. Sa fiche permet aussi de le garder levé ou baissé. **Levé, il bloque aussi tes habitants** : ceux qui sont dehors y restent, et ceux qui sont dedans ne sortent plus. Garde donc de la nourriture et un entrepôt à l'intérieur. Devant l'eau, les pillards attendent un moment, puis repartent. Un entrepôt resté dehors peut toujours être pillé. Si une tour, une muraille ou une palissade le touche, il devient une arche de pierre qui s'y raccorde.
+
+![Un village entouré de douves](images/guide/douves.jpg)
+
 ## Les habitants
 
 <img src="images/guide/fiche-habitant.jpg" align="right" width="280" alt="La fiche d'une habitante">
@@ -238,9 +270,10 @@ Quand quelqu'un meurt, un manœuvre reprend son poste. Garde toujours quelques m
 | | Métier | Travail |
 |---|---|---|
 | <img src="images/guide/icones/hab_manoeuvre.png" width="30" alt=""> | **Manœuvre** | Livre les chantiers, coupe les arbres marqués, ramasse les pierres. Toute personne sans métier est manœuvre. |
-| <img src="images/guide/icones/hab_batisseur.png" width="30" alt=""> | **Bâtisseur** | Construit bâtiments, chemins, ponts et murs, et répare les murs. |
+| <img src="images/guide/icones/hab_batisseur.png" width="30" alt=""> | **Bâtisseur** | Construit bâtiments, chemins, ponts, canaux, barrages et murs, et répare les murs. |
 | <img src="images/guide/icones/hab_cueilleur.png" width="30" alt=""> | **Cueilleur** | Rapporte à manger de la forêt. |
 | <img src="images/guide/icones/hab_fermier.png" width="30" alt=""> | **Fermier** | Sème et moissonne, puis aide les manœuvres le reste de l'année. |
+| <img src="images/guide/icones/hab_meunier.png" width="30" alt=""> | **Meunier** | Moud le grain des champs en farine. |
 | <img src="images/guide/icones/hab_pecheur.png" width="30" alt=""> | **Pêcheur** | Pêche toute l'année. |
 | <img src="images/guide/icones/hab_chasseur.png" width="30" alt=""> | **Chasseur** | Rapporte viande et fourrures. |
 | <img src="images/guide/icones/hab_forestier.png" width="30" alt=""> | **Forestier** | Coupe et replante. |
@@ -252,7 +285,7 @@ Quand quelqu'un meurt, un manœuvre reprend son poste. Garde toujours quelques m
 | <img src="images/guide/icones/hab_instituteur.png" width="30" alt=""> | **Instituteur** | Fait la classe. |
 | <img src="images/guide/icones/hab_pretre.png" width="30" alt=""> | **Prêtre** | Tient l'église. Sans lui, personne n'y va. |
 | <img src="images/guide/icones/hab_medecin.png" width="30" alt=""> | **Médecin** | Soigne les malades. |
-| <img src="images/guide/icones/hab_garde.png" width="30" alt=""> | **Garde** | Tire sur les pillards depuis une tour ou le donjon. |
+| <img src="images/guide/icones/hab_garde.png" width="30" alt=""> | **Garde** | Tire sur les pillards depuis une tour ou le donjon. Pendant une attaque, il y reste. |
 
 Change les métiers avec **−** et **+**, ou choisis une personne précise depuis sa fiche.
 
@@ -277,7 +310,7 @@ Bois de chauffage à prévoir pour un hiver, par maison habitée :
 ### Avec l'option Saisons rudes
 
 - **Tempête** : on se déplace bien plus lentement, et des arbres sont abattus.
-- **Sécheresse**, en été : un tiers des semis est perdu, la cueillette et les puits donnent moins.
+- **Sécheresse**, en été : un tiers des semis est perdu (deux fois moins près d'un canal, rien si un barrage l'alimente), et la cueillette et les puits donnent moins.
 - **Gel précoce**, en automne : la moitié de ce qui n'est pas encore moissonné est perdue.
 - **Grand froid**, en hiver : les maisons brûlent plus de bois.
 
@@ -292,7 +325,7 @@ Bois de chauffage à prévoir pour un hiver, par maison habitée :
 
 ## Fortifications et pillards
 
-Les fortifications se débloquent quand chacun des 16 bâtiments du village a été construit au moins une fois. L'onglet indique où tu en es.
+Les fortifications se débloquent quand chacun des 17 bâtiments du village a été construit au moins une fois. L'onglet indique où tu en es.
 
 ![Un village fermé par une muraille, avec ses tours et son donjon](images/guide/village-fortifie.jpg)
 
@@ -301,20 +334,21 @@ Les fortifications se débloquent quand chacun des 16 bâtiments du village a é
 | <img src="images/guide/icones/palissade_5.png" width="64" alt=""> | **Palissade** | 3 bois par case | Un mur rapide à dresser. |
 | <img src="images/guide/icones/muraille_5.png" width="64" alt=""> | **Muraille** | 10 pierre par case | Quatre fois plus solide. Se trace par-dessus une palissade pour la remplacer. |
 | <img src="images/guide/icones/porte_x.png" width="64" alt=""> | **Porte** | 8 bois, 4 fer | Le seul passage pour les habitants. Les pillards la visent. |
+| <img src="images/guide/icones/pont_levis.png" width="64" alt=""> | **Pont-levis** | 80 bois, 100 pierre, 50 fer | Le passage d'un village entouré d'un canal. Levé, il ne laisse passer personne, tes habitants non plus. |
 | <img src="images/guide/icones/tour.png" width="64" alt=""> | **Tour de guet** | 20 bois, 60 pierre | 2 gardes, qui tirent jusqu'à 9 cases. Se pose aussi sur un mur ou contre une porte. |
 | <img src="images/guide/icones/donjon.png" width="64" alt=""> | **Donjon** | 400 pierre, 60 fer | 4 gardes, qui tirent jusqu'à 11 cases. Chaque pillard emporte deux fois moins. |
 
 **Construire une enceinte :**
 
 1. Pose d'abord une porte.
-2. Trace le mur en glissant, en passant par la porte. La rivière et les bâtiments peuvent compléter l'enceinte.
+2. Trace le mur en glissant, en passant par la porte. La rivière, les canaux et les bâtiments peuvent compléter l'enceinte.
 3. Place une tour à côté de chaque porte, et affecte des gardes.
 
 Avec un donjon et une enceinte fermée, ta colonie devient un village fortifié.
 
 ![L'onglet Fortifications](images/guide/fortifications.jpg)
 
-**Les pillards**, si l'option est active, viennent une première fois environ 8 mois après le déblocage, puis tous les 9 à 15 mois. La bande grossit avec ton village et à chaque attaque. Ils ne blessent personne : ils volent dans les réserves ce que tu as en plus grande quantité, puis s'enfuient. Avec des gardes en poste, tu es prévenu plus tôt. Une bande qui perd trop de monde renonce, et les bâtisseurs relèvent les murs tombés.
+**Les pillards**, si l'option est active, viennent une première fois environ 8 mois après le déblocage, puis tous les 9 à 15 mois. La bande grossit avec ton village et à chaque attaque. Ils ne blessent personne : ils volent dans les réserves ce que tu as en plus grande quantité, puis s'enfuient. Avec des gardes en poste, tu es prévenu plus tôt. Juste avant l'attaque, tous les gardes rejoignent leur tour et y restent : ils y mangent et s'y réchauffent sur les réserves du village. Une bande qui perd trop de monde renonce, et les bâtisseurs relèvent les murs tombés.
 
 ![Des pillards devant une porte défendue par une tour](images/guide/attaque.jpg)
 
