@@ -1,8 +1,8 @@
 {
-  "version": "0.15.5",
+  "version": "0.16.0",
   "moteur": "4.8",
-  "paquet": "Colonie-0.15.5.pck",
-  "taille": 4162772,
-  "sha256": "344d37796869c659d09896956e3f5441c144f152b0029a65c8bc331abef1ca00",
-  "nouveautes": "Une porte placée entre deux tours se raccorde aux deux. Les fermiers récoltent deux cases par trajet et finissent leurs champs avant l'hiver (0.15.4). Sélection des bâtiments corrigée près des tours (0.15.3)."
+  "paquet": "Colonie-0.16.0.pck",
+  "taille": 4169716,
+  "sha256": "b3c02a88b4b87794b74bf6fecec7d7696b3f189086896d4cb779a0ce416ee288",
+  "nouveautes": "Constructions rangées en sous-menus. Statistiques sur 5 et 10 ans. Production annuelle de chaque bâtiment et sa part dans celle du village."
 }

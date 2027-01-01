@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.15.5 (0.14.2 sur Android, sans le diagnostic).
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.16.0, la même sur Windows et Android.
 
 ## Sommaire
 
@@ -86,8 +86,8 @@ La partie commence au printemps. Une année dure 15 minutes à la vitesse ×1, e
 3. **La population et le bien-être** moyen.
 4. **La vitesse du jeu**, les statistiques et le menu.
 5. **Les métiers** : personnes en poste et postes ouverts. **−** et **+** en retirent ou en ajoutent. Un métier apparaît quand son bâtiment est construit.
-6. **Les constructions**, en deux onglets : le village et les fortifications.
-7. **Les ordres** : couper, ramasser, effacer.
+6. **Les constructions**, rangées en sous-menus : maison et stock, nourriture, bois, pierre et fer, ateliers, services, terrain (chemins et pont) et fortifications.
+7. **Les ordres** : couper, ramasser, effacer. Ils restent affichés dans tous les sous-menus.
 
 Les alertes s'affichent sous les métiers, les plus graves en premier : nourriture qui manque, habitants sans maison, bâtiment sans personne.
 
@@ -320,7 +320,7 @@ Avec un donjon et une enceinte fermée, ta colonie devient un village fortifié.
 
 ## Statistiques
 
-La touche **T** ouvre trois onglets, sur 3 mois à 2 ans.
+La touche **T** ouvre quatre onglets. Les trois premiers se lisent sur 3 mois à 10 ans.
 
 **Ressources** : le stock, ce qui entre et ce qui sort chaque mois.
 
@@ -333,6 +333,10 @@ La touche **T** ouvre trois onglets, sur 3 mois à 2 ans.
 **Bien-être** : ce qui pèse sur le moral, et des conseils pour l'améliorer.
 
 ![Le bien-être et ses conseils](images/guide/stats-bien-etre.jpg)
+
+**Bâtiments** : ce que chaque bâtiment a produit cette année et l'an dernier, et sa part dans la production du village. Un clic sur un bâtiment le montre sur la carte. Sa fiche donne les mêmes chiffres.
+
+![La production de chaque bâtiment](images/guide/stats-batiments.jpg)
 
 ## Sauvegardes et mises à jour
 
