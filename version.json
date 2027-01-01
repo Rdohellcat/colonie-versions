@@ -4,5 +4,5 @@
   "paquet": "Colonie-0.17.2.pck",
   "taille": 4474036,
   "sha256": "b5acf5019ce7db895c48ebaafeb7e6965e4af9ee71ad545922dc23c3a352eb01",
-  "nouveautes": "Creuser un canal coûte maintenant 2 bois et 3 pierre par case. Les canaux déjà creusés ne changent pas."
+  "nouveautes": "Maîtriser l'eau : canaux à creuser (menu Terrain, 2 bois et 3 pierre par case), champs irrigués près d'un canal (25 % de récolte en plus, sécheresse sans effet), moulin à eau (30 % de nourriture en plus sur les récoltes), pont-levis (menu Fortifications). Un canal autour du village arrête les pillards ; levé, le pont-levis bloque aussi les habitants. Le fer arrive environ deux fois moins vite, à la mine comme à la main."
 }
