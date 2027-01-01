@@ -1,8 +1,8 @@
 {
-  "version": "0.18.1",
+  "version": "0.19.0",
   "moteur": "4.8",
-  "paquet": "Colonie-0.18.1.pck",
-  "taille": 4932772,
-  "sha256": "cc95708efcc7cea7280051950d1e134a6767b110483dbaaa5947800a8eec1f83",
-  "nouveautes": "Le meunier porte trois fois plus de grain par voyage, et le pied d'un barrage est plus long pour poser un moulin. Barrages (menu Terrain) : la retenue alimente les canaux pendant les sécheresses, un moulin au pied donne plus de farine, et on traverse sur la crête ; les terres basses en amont sont noyées. Contre une tour, une muraille ou une palissade, le pont-levis devient une arche de pierre qui les touche. Pendant une attaque, tous les gardes rejoignent leur tour et y restent. Maîtriser l'eau : canaux à creuser (menu Terrain, 2 bois et 3 pierre par case), champs irrigués près d'un canal (25 % de récolte en plus, sécheresse deux fois moins grave), moulin à eau (30 % de nourriture en plus sur les récoltes), pont-levis (menu Fortifications). Un canal autour du village arrête les pillards ; levé, le pont-levis bloque aussi les habitants. Le fer arrive environ deux fois moins vite, à la mine comme à la main."
+  "paquet": "Colonie-0.19.0.pck",
+  "taille": 4936068,
+  "sha256": "dcf6126c1ecc7f4f3c778de3b34044683a5b28bca2c021f1ea2509c81dea09b2",
+  "nouveautes": "Épidémies : plus il y a d'habitants logés au même endroit, plus le risque est grand, et la maladie passe de voisin en voisin. Un médecin à l'hôpital et des puits la freinent, des quartiers espacés l'évitent. La fiche d'une maison indique le risque de son quartier. Option activée au départ, à couper dans le menu. Le meunier porte aussi trois fois plus de grain par voyage."
 }

@@ -6,7 +6,7 @@ Tu guides quelques familles installées au bord d'une rivière. Il faut les nour
 
 ![Un village en été, au bord de la rivière](images/guide/village.jpg)
 
-Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.18.1, sur Windows et Android.
+Le jeu est solo et se joue sans connexion. Ce guide décrit la version 0.19.0, sur Windows et Android.
 
 ## Sommaire
 
@@ -51,12 +51,13 @@ Sur Android, pas de mise à jour automatique : installer le nouvel APK par-dessu
 | Gel | environ 2 mois | environ 3 mois | un peu plus de 3 mois |
 | Maladies et accidents | rares | normaux | fréquents |
 
-Deux options s'ajoutent au niveau choisi :
+Trois options s'ajoutent au niveau choisi :
 
 - **Saisons rudes** : tempêtes, gels précoces, sécheresses et vagues de grand froid.
 - **Attaques de pillards** : elles ne commencent qu'une fois les [fortifications](#fortifications-et-pillards) débloquées. Cette option se change aussi en cours de partie, dans le menu.
+- **Épidémies** : activée au départ. Plus il y a d'habitants logés au même endroit, plus le risque est grand. Elle se change aussi en cours de partie.
 
-Pour une première partie, prends Facile sans option.
+Pour une première partie, prends Facile, sans saisons rudes ni attaques.
 
 ## Ta première année
 
@@ -320,6 +321,10 @@ Bois de chauffage à prévoir pour un hiver, par maison habitée :
 
 - **La faim et le froid** tuent vite. Ce sont les deux premiers dangers d'une partie.
 - **La maladie** se transmet surtout dans une même maison. On peut guérir seul, mais un médecin à l'hôpital est bien plus sûr. Un puits réduit le risque de moitié.
+- **Les épidémies** partent des quartiers très peuplés. Le risque est nul jusqu'à 25 habitants logés à moins de 8 cases les uns des autres, puis il monte avec chaque habitant de plus. Clique sur une maison pour voir combien de monde vit autour et le risque du quartier. Une fois déclarée, l'épidémie passe de voisin en voisin.
+  - **L'éviter** : bâtis plusieurs quartiers espacés plutôt qu'un seul très serré.
+  - **L'arrêter** : garde un médecin à l'hôpital. Sans lui, elle peut toucher presque tout le village et tuer une personne sur dix. L'eau du puits réduit la contagion de 40 %.
+  - Un habitant guéri est protégé jusqu'à la fin, puis le village a un an de répit.
 - **Les maladies des champs** détruisent, certains étés, de 25 à 60 % d'un champ. Ne compte pas seulement sur les champs.
 - **Les accidents** à la mine et à la carrière peuvent être mortels. N'y laisse pas du monde sans raison quand le stock est bon.
 
