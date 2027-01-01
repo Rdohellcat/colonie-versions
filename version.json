@@ -1,8 +1,8 @@
 {
-  "version": "0.15.1",
+  "version": "0.15.2",
   "moteur": "4.8",
-  "paquet": "Colonie-0.15.1.pck",
-  "taille": 4142900,
-  "sha256": "10f55a82dec6e3da4a487d67bb7b54cb4d879de059e7193332819e1db198f864",
-  "nouveautes": "Diagnostic (F3) : on peut jouer avec l'affichage ouvert, et un fichier de relevés à envoyer. Affichage du jeu bien plus léger."
+  "paquet": "Colonie-0.15.2.pck",
+  "taille": 4162356,
+  "sha256": "c9f2d3d120284a2151b13fa0c3b44cf47ed5a71a488f1748985dbc8229c7215a",
+  "nouveautes": "Beaucoup plus fluide quand de nombreux arbres sont marqués à couper. Mesures du diagnostic corrigées."
 }
